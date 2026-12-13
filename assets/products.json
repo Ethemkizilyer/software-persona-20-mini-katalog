@@ -1,0 +1,56 @@
+[
+  {
+    "id": "lamp-01",
+    "name": "Aster Masa Lambası",
+    "category": "Aydınlatma",
+    "description": "Akşam okuma saatlerine yumuşak bir ışık. Mat yüzeyli gövdesi çalışma masasında sakin bir odak noktası oluşturur.",
+    "price": 1249.9,
+    "image": "assets/images/aster.png",
+    "isFeatured": true
+  },
+  {
+    "id": "vase-02",
+    "name": "Kıyı Seramik Vazo",
+    "category": "Ev & Yaşam",
+    "description": "El yapımı hissi veren dokulu seramik form. Tek başına ya da mevsim çiçekleriyle kullanılabilir.",
+    "price": 890,
+    "image": "assets/images/kiyi.png",
+    "isFeatured": true
+  },
+  {
+    "id": "headphones-03",
+    "name": "Sade Kablosuz Kulaklık",
+    "category": "Teknoloji",
+    "description": "Günlük dinleme için hafif ve sade bir tasarım. Ürün verileri bu eğitim projesinde yerel JSON dosyasından okunur.",
+    "price": 2190,
+    "image": "assets/images/sade.png",
+    "isFeatured": false
+  },
+  {
+    "id": "mug-04",
+    "name": "Toprak Kahve Kupası",
+    "category": "Mutfak",
+    "description": "Geniş kulplu, sıcak tonlarda bir seramik kupa. Sabah kahvesi ve uzun çalışma molaları için.",
+    "price": 345.5,
+    "image": "assets/images/toprak.png",
+    "isFeatured": false
+  },
+  {
+    "id": "notebook-05",
+    "name": "Günlük Not Defteri",
+    "category": "Kırtasiye",
+    "description": "Fikirleri, listeleri ve küçük planları bir arada tutan çizgili defter.",
+    "price": 189,
+    "image": "assets/images/gunluk.png",
+    "isFeatured": false
+  },
+  {
+    "id": "chair-06",
+    "name": "Mola Sandalyesi",
+    "category": "Ev & Yaşam",
+    "description": "Kompakt yaşam alanları için yalın çizgili bir sandalye konsepti.",
+    "price": 3790,
+    "image": "assets/images/mola.png",
+    "isFeatured": true
+  }
+]
